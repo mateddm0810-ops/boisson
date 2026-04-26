@@ -1,0 +1,14 @@
+C:\workspace\calculAire\bin\Debug\net10.0\calculAire.exe
+C:\workspace\calculAire\bin\Debug\net10.0\calculAire.deps.json
+C:\workspace\calculAire\bin\Debug\net10.0\calculAire.runtimeconfig.json
+C:\workspace\calculAire\bin\Debug\net10.0\calculAire.dll
+C:\workspace\calculAire\bin\Debug\net10.0\calculAire.pdb
+C:\workspace\calculAire\obj\Debug\net10.0\calculAire.GeneratedMSBuildEditorConfig.editorconfig
+C:\workspace\calculAire\obj\Debug\net10.0\calculAire.AssemblyInfoInputs.cache
+C:\workspace\calculAire\obj\Debug\net10.0\calculAire.AssemblyInfo.cs
+C:\workspace\calculAire\obj\Debug\net10.0\calculAire.csproj.CoreCompileInputs.cache
+C:\workspace\calculAire\obj\Debug\net10.0\calculAire.dll
+C:\workspace\calculAire\obj\Debug\net10.0\refint\calculAire.dll
+C:\workspace\calculAire\obj\Debug\net10.0\calculAire.pdb
+C:\workspace\calculAire\obj\Debug\net10.0\calculAire.genruntimeconfig.cache
+C:\workspace\calculAire\obj\Debug\net10.0\ref\calculAire.dll

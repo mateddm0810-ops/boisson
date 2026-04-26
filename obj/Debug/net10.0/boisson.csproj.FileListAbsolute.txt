@@ -1,0 +1,14 @@
+C:\workspace\boisson\bin\Debug\net10.0\boisson.exe
+C:\workspace\boisson\bin\Debug\net10.0\boisson.deps.json
+C:\workspace\boisson\bin\Debug\net10.0\boisson.runtimeconfig.json
+C:\workspace\boisson\bin\Debug\net10.0\boisson.dll
+C:\workspace\boisson\bin\Debug\net10.0\boisson.pdb
+C:\workspace\boisson\obj\Debug\net10.0\boisson.GeneratedMSBuildEditorConfig.editorconfig
+C:\workspace\boisson\obj\Debug\net10.0\boisson.AssemblyInfoInputs.cache
+C:\workspace\boisson\obj\Debug\net10.0\boisson.AssemblyInfo.cs
+C:\workspace\boisson\obj\Debug\net10.0\boisson.csproj.CoreCompileInputs.cache
+C:\workspace\boisson\obj\Debug\net10.0\boisson.dll
+C:\workspace\boisson\obj\Debug\net10.0\refint\boisson.dll
+C:\workspace\boisson\obj\Debug\net10.0\boisson.pdb
+C:\workspace\boisson\obj\Debug\net10.0\boisson.genruntimeconfig.cache
+C:\workspace\boisson\obj\Debug\net10.0\ref\boisson.dll
